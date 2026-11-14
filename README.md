@@ -23,3 +23,8 @@ npm start        # listens on http://localhost:4280
 curl http://localhost:4280/health
 # {"ok":true}
 ```
+
+## API
+
+- `GET  /api/todos` — list todos
+- `POST /api/todos` — create a todo
